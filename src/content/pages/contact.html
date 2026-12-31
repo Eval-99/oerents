@@ -72,6 +72,19 @@ permalink: "/contact/"
                         <input required type="text" id="phone-265" name="phone" placeholder="Phone">
                     </label>
                     <label>
+                        Services
+                            <select required id="services-265" name="services" >
+                            <option value="" disabled selected>Select a Service</option>
+                            {% set seen = [] %}
+                              {% for service in services %}
+                                {% if service.type not in seen %}
+                                  <option value="{{ service.type }}">{{ service.type }}</option>
+                                  {% set _ = seen.push(service.type) %}
+                                {% endif %}
+                              {% endfor %}
+                        </select>
+                    </label>
+                    <label>
                         How Did You Find Us
                         <input type="text" id="find-265" name="find-us" placeholder="How did you find us?">
                     </label>
@@ -116,5 +129,21 @@ permalink: "/contact/"
             </div>
         </div>
     </section>
+
+    <!-- ============================================ -->
+    <!--              Dropdown Selector               -->
+    <!-- ============================================ -->
+
+    <script>
+        (function () {
+            const wanted = new URLSearchParams(window.location.search).get('services');
+            const dropdown = document.getElementById('services-265');
+            if (!wanted || !dropdown) return;
+
+            if ([...dropdown.options].some(option => option.value === wanted)) {
+                dropdown.value = wanted;
+            }
+        })();
+    </script>
 
 {% endblock %}

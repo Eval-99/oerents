@@ -57,6 +57,8 @@
             }
 
             input,
+            select,
+            option,
             textarea {
                 font-size: (16/16rem);
                 width: 100%;
@@ -78,6 +80,11 @@
                 font-family: inherit;
                 padding-top: (20/16rem);
                 min-height: (120/16rem);
+            }
+
+            select {
+                font-family: inherit;
+                background-color: #fff;
             }
 
             .cs-button-solid {
@@ -337,6 +344,7 @@
             #cs-form-265 {
                 label,
                 input,
+                select,
                 textarea {
                     background-color: transparent;
                     color: var(--bodyTextColorWhite);
@@ -345,6 +353,9 @@
                         /* lighten up the color of the text by 40%*/
                         filter: brightness(1.4);
                     }
+                }
+                option {
+                    background-color: var(--dark);
                 }
             }
 

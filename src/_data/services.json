@@ -1,0 +1,34 @@
+[
+	{
+		"name": "Canvas Tote Bag",
+		"type": "Cabinets",
+		"price": "$28.00",
+		"description": "Heavyweight organic cotton tote with reinforced handles.",
+		"image": "/assets/images/portfolio/port4.jpg",
+		"inStock": true
+	},
+	{
+		"name": "Ceramic Pour-Over Mug",
+		"type": "Remodels",
+		"price": "$34.00",
+		"description": "Hand-glazed 12oz stoneware mug for daily coffee.",
+		"image": "/assets/images/portfolio/port7.jpg",
+		"inStock": false
+	},
+	{
+		"name": "Another item",
+		"type": "New Construction",
+		"price": "$34.00",
+		"description": "Hand-glazed 12oz stoneware mug for daily coffee.",
+		"image": "/assets/images/portfolio/port9.jpg",
+		"inStock": true
+	},
+	{
+		"name": "Yet another item",
+		"type": "Forklift",
+		"price": "$34.00",
+		"description": "Hand-glazed 12oz stoneware mug for daily coffee.",
+		"image": "/assets/images/portfolio/port2.jpg",
+		"inStock": true
+	}
+]
